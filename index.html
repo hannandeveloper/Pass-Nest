@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassNest | Save home for all sensitive logins.</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="ui/main.css">
+    <link rel="stylesheet" href="ui/component.css">
+</head>
+
+<body class="">
+    <nav>
+        <img src="PassNestLogo.png" alt="Name">
+        <input class="l" type="checkbox" id="darkModeBtn"/>
+    </nav>
+    <section class="passwordGenerator">
+        <h1>Password generator </h1>
+        <div class="geneBox">
+            <div class="formInput">
+                <input type="text" placeholder="Generated Password .... " class="passwordBox input">
+                <span class="input-border"></span>
+            </div>
+            <i class="ri-clipboard-fill copyBtn"></i>
+        </div>
+        <button class="generatePasswordBtn">Generate</button>
+    </section>
+
+    <section class="passwordManager">
+        <h1>Password Manager</h1>
+        <div class="boxx">
+            <button class="addNewPassword">Add New !! </button>
+            <p class="instruction">// Please authenticate and unlock your vault first before creating items!</p>
+        </div>
+        <div class="form none">
+            <h2>Enter details</h2>
+            <i class="ri-close-line closeBtn"></i>
+            <p>Enter website name:</p>
+            <div class="formInput">
+                <input class="input" required="" type="text" placeholder="e.g: instagram" id="nameOfPlatform">
+                <span class="input-border"></span>
+            </div>
+            <p>Enter password:</p>
+            <div class="formInput">
+                <input class="input" required="" type="password" class="selector" id="userPassword"
+                    placeholder="e.g @5fdg">
+                <span class="input-border"></span>
+            </div>
+            <div class="content">
+                <label class="checkBox">
+                    <input type="checkbox" onclick="showPassword('#userPassword')">
+                    <div class="transition"></div>
+                </label>
+            </div>
+            <button class="addPassword">Add</button>
+        </div>
+    </section>
+
+    <section class="setVaultPassword">
+        <h1>Set your vault password</h1>
+        <p class="instruction" >\\ '1234' is default password</p>
+        <p class="instruction" >\\ Change your password immediatily.</p>
+        <p class="instruction" >\\ It is recommended to set a password that you don't forget.</p>
+        <div class="formInput">
+            <input class="input" placeholder="Old password" required="" type="password" id="oldPassword"
+                class="selector">
+            <span class="input-border"></span>
+        </div>
+        <div class="content">
+            <label class="checkBox">
+                <input type="checkbox" onclick="showPassword('#oldPassword')">
+                <div class="transition"></div>
+            </label>
+        </div>
+        <button class="verifyOldPassword">verify</button>
+        <h1 class="errorOfVerification none errorMessage"> THis Password is not correct. </h1>
+        <div class="setVaultNewPassword none">
+            <div class="formInput">
+                <input class="input" required="" type="password" placeholder="New Password" id="newPassword"
+                    class="selector">
+                <span class="input-border"></span>
+            </div>
+            <div class="content">
+                <label class="checkBox">
+                    <input type="checkbox" onclick="showPassword('#newPassword')">
+                    <div class="transition"></div>
+                </label>
+            </div>
+            <div class="formInput">
+                <input class="input" required="" type="password" placeholder="Confrim password" id="confrimPassword"
+                    class="selector">
+                <span class="input-border"></span>
+            </div>
+            <div class="content">
+                <label class="checkBox">
+                    <input type="checkbox" onclick="showPassword('#confrimPassword')">
+                    <div class="transition"></div>
+                </label>
+            </div>
+            <button class="setVaultPassword">Set!!</button>
+        </div>
+    </section>
+    <!-- where all password will be saved  -->
+    <section class="Vault">
+        <h1>Vault</h1>
+        <button class="showVault">Show</button>
+        <i class="ri-close-line closeBtnVault"></i>
+        <div class="vaultPasswordSection none">
+            <div class="formInput">
+                <input class="input" required="" type="password" placeholder="Enter your password" id="vaultPassword"
+                    class="selector">
+                <span class="input-border"></span>
+            </div>
+            <div class="content">
+                <label class="checkBox">
+                    <input type="checkbox" onclick="showPassword('#vaultPassword')">
+                    <div class="transition"></div>
+                </label>
+            </div>
+            <button class="enterVaultPassword">Enter!!</button>
+        </div>
+        <div class="vaultArea none" id="vault">
+        </div>
+        <div class="errorOfVaultPassword none ">
+            <h1 class="errorMessage">the password of vault is incorrect </h1>
+        </div>
+    </section>
+ <footer>
+  <div class="footer-content">
+    <h3>Made with ❤️ by Hannan</h3>
+    
+    <!-- Social Links -->
+    <div class="footer-socials">
+      <a href="" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <i class="ri-github-fill"></i>
+      </a>
+      <a href="" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <i class="ri-linkedin-box-fill"></i>
+      </a>   
+      <a href="" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <i class="ri-instagram-fill"></i>
+      </a>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <a href="#privacy">Privacy Policy</a>
+      <span>•</span>
+      <a href="#terms">Terms</a>
+    </div>
+
+    <p class="copyright">&copy; 2026 PassNest. All rights reserved.</p>
+  </div>
+</footer>
+
+
+    <script src="features/passwordGenerator.js"></script>
+    <script src="features/passwordManager.js"></script>
+    <script src="features/darkMode.js"></script>
+</body>
+
+</html>
