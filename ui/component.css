@@ -73,7 +73,7 @@
 }
 /* Hover on Input */
 input:hover {
- background: var(--input-hovered-color);
+ background: #fff6d4;
 }
 
 input:focus {
