@@ -1,4 +1,4 @@
-# 🔐 Password Manager
+#  Password Manager
 
 ![App Screenshot](PassNestLogo.png)
 
@@ -6,10 +6,10 @@ A secure, lightweight, and user-friendly password manager designed to help users
 
 ---
 
-> 🌐 **Check out the live application here:** [View ](https://passnest-h.netlify.app/)
+>  **Check out the live application here:** [View ](https://passnest-h.netlify.app/)
 
 ---
-## ✨ Features
+##  Features
 
 -  **Secure Storage:** Safely store account credentials with encryption.
 -  **Password Generator:** Generate strong, random passwords using customizable character criteria.
@@ -18,7 +18,7 @@ A secure, lightweight, and user-friendly password manager designed to help users
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Language:** JavaScript
 - **Database/Storage:** Local Storage 
